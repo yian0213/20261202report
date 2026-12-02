@@ -21,6 +21,7 @@ table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:11px 9px
 .flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:12px}.step{padding:16px;border-radius:16px;background:#f8f4ff;border:1px solid #e9e0f7}.step:nth-child(2){background:#eef8f2;border-color:#dceee2}.step:nth-child(3){background:#fff5e9;border-color:#f3e6d4}.step:nth-child(4){background:#fff0ed;border-color:#f3ded8}.step b{display:block;margin-bottom:5px}
 .tag{display:inline-block;background:#eef6ef;color:#477c69;padding:3px 10px;border-radius:999px;font-size:.8rem;margin:2px}
 .missing{background:#fff8e9;border:1px dashed #e8c97f;border-radius:16px;padding:17px}.missing ul{margin:8px 0 0;padding-left:1.3rem}
+.photo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:14px}.photo-grid figure{margin:0;background:#fffaf2;border:1px solid var(--line);border-radius:16px;overflow:hidden}.photo-grid img{display:block;width:100%;height:260px;object-fit:cover;background:#f3eee7}.photo-grid figcaption{padding:11px 14px;color:#58665f;font-size:.92rem}
 footer{text-align:center;padding:25px 0 35px;color:#81818a;font-size:.88rem}
 @media(max-width:600px){.topline{align-items:flex-start;flex-direction:column}.card,section.panel{padding:17px}th{width:36%}nav{gap:6px}}
 </style>
@@ -29,7 +30,7 @@ footer{text-align:center;padding:25px 0 35px;color:#81818a;font-size:.88rem}
 <header><div class="wrap">
 <div class="topline"><span>🧭 FIELD NOTE · 2026.12.02</span><span class="pill">專題紀錄｜20261202report</span></div>
 <div class="hero"><div class="emoji">🌏🔎</div><h1>重力小隊的測量日記</h1><p>使用 Scintrex CG-6 相對重力儀，沿測線進行定點觀測。這頁整理儀器資訊、測點安排，以及為什麼要記錄時間並進行迴圈測量。</p></div>
-<nav><a href="#facts">📌 基本資料</a><a href="#instrument">🔧 儀器介紹</a><a href="#method">📏 測量方式</a><a href="#loop">🔁 迴圈測量</a><a href="#todo">🗂️ 資料待補</a></nav>
+<nav><a href="#facts">📌 基本資料</a><a href="#instrument">🔧 儀器介紹</a><a href="#method">📏 測量方式</a><a href="#loop">🔁 迴圈測量</a><a href="#photos">📷 現場照片</a><a href="#todo">🗂️ 資料待補</a></nav>
 </div></header>
 <main class="wrap">
 <div class="section-title" id="facts"><span class="num">01</span><h2>先看這次測量的重點</h2></div>
@@ -45,6 +46,17 @@ footer{text-align:center;padding:25px 0 35px;color:#81818a;font-size:.88rem}
 <h3>Scintrex CG-6 Autograv｜相對重力儀</h3>
 <p>相對重力儀主要用來比較不同測站之間的重力讀值差異。它量到的是相對變化，不應直接把單一讀值當成該地點的絕對重力值。</p>
 <div class="callout">💡 <strong>簡單理解：</strong>把儀器帶到不同測點，記錄各點讀值，再配合測站位置、觀測時間與必要改正，分析測線上的重力相對變化。</div>
+</section>
+
+
+<div class="section-title" id="photos"><span class="num">📷</span><h2>現場照片紀錄</h2></div>
+<section class="panel">
+<p>以下照片為本次重力測量上傳的現場影像，作為儀器與測量過程的紀錄。</p>
+<div class="photo-grid">
+<figure><img src="images/20261202_094224.jpg" alt="2026年12月2日重力測量現場照片一"><figcaption>現場紀錄一｜CG-6 儀器與測量作業</figcaption></figure>
+<figure><img src="images/20261202_103702.jpg" alt="2026年12月2日重力測量現場照片二"><figcaption>現場紀錄二｜重力測量過程</figcaption></figure>
+</div>
+<p class="sub">照片依上傳檔案呈現；未從照片推定任何重力讀值或測量結果。</p>
 </section>
 
 <div class="section-title" id="method"><span class="num">03</span><h2>這次怎麼測量？</h2></div>
