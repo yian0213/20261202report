@@ -3,55 +3,84 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="2026年12月2日 Scintrex CG-6 相對重力測量紀錄">
-<title>20261202｜重力測量紀錄</title>
+<meta name="theme-color" content="#fff7ec">
+<meta name="description" content="2026年12月2日 Scintrex CG-6 相對重力測量紀錄：儀器、測點間距、時間變化與迴圈測量。">
+<title>重力小隊｜相對重力測量紀錄</title>
 <style>
-:root{--ink:#172b3a;--muted:#607383;--paper:#f4f7f8;--accent:#147d83;--line:#dce5e8}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 system-ui,-apple-system,"Noto Sans TC",sans-serif}
-header{background:linear-gradient(130deg,#102c3b,#176b70);color:white;padding:64px 22px 58px}
-.wrap{max-width:980px;margin:auto;padding:0 22px}.eyebrow{letter-spacing:.13em;text-transform:uppercase;font-size:.78rem;opacity:.8}
-h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.18;margin:.55rem 0}header p{max-width:680px;color:#d7e9e9}
-main{padding:34px 0 64px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
-.card,section{background:white;border:1px solid var(--line);border-radius:16px;padding:22px;margin-bottom:18px;box-shadow:0 6px 24px #16374608}
-.metric{font-size:1.65rem;font-weight:750;color:var(--accent)}.label{color:var(--muted);font-size:.9rem}
-h2{font-size:1.35rem;margin:0 0 14px}h3{font-size:1.03rem;margin:0 0 5px}
-ul,ol{padding-left:1.35rem}li{margin:.35rem 0}.tag{display:inline-block;border:1px solid #b8d5d5;color:#176b70;padding:2px 10px;border-radius:999px;font-size:.82rem}
-.note{background:#f0f7f7;border-left:4px solid var(--accent);padding:12px 15px;border-radius:8px;color:#39545d}
-footer{padding:24px 0;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
-a{color:var(--accent)}.steps{counter-reset:step;list-style:none;padding:0}.steps li{counter-increment:step;display:flex;gap:12px;margin:12px 0}.steps li:before{content:counter(step);background:#e3f1f1;color:#176b70;border-radius:50%;width:28px;height:28px;flex:0 0 28px;text-align:center;font-weight:700}
+:root{--ink:#354052;--muted:#687487;--cream:#fffaf2;--paper:#fff7ec;--peach:#ffcfad;--coral:#ee9277;--mint:#cce8d8;--green:#477c69;--lav:#e8def8;--yellow:#ffe9a8;--line:#eee3d5;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.8 system-ui,-apple-system,"Noto Sans TC",sans-serif}
+a{color:#477c69}header{padding:28px 20px 54px;background:radial-gradient(circle at 85% 15%,#ffe7b5 0 8%,transparent 8.5%),radial-gradient(circle at 8% 90%,#d8eee1 0 10%,transparent 10.5%),linear-gradient(135deg,#fff0dc,#fce4df 55%,#e8e5fa)}
+.wrap{max-width:1000px;margin:auto;padding:0 20px}.topline{display:flex;justify-content:space-between;align-items:center;gap:12px;color:#7d6c65;font-size:.9rem}.pill{display:inline-block;padding:5px 13px;border-radius:999px;background:#fff9;border:1px solid #fff;font-size:.82rem}
+.hero{text-align:center;padding:36px 0 10px}.hero .emoji{font-size:3rem}.hero h1{font-size:clamp(2rem,6vw,3.5rem);line-height:1.2;margin:10px 0;color:#485365}.hero p{max-width:700px;margin:0 auto;color:#6b6870}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:9px;margin-top:24px}nav a{text-decoration:none;background:#fff9;padding:7px 13px;border-radius:999px;color:#5c6d69;font-size:.9rem}
+main{padding:30px 0 55px}.section-title{display:flex;align-items:center;gap:10px;margin:28px 0 14px}.section-title .num{display:grid;place-items:center;width:36px;height:36px;border-radius:12px;background:var(--yellow);font-weight:800}.section-title h2{font-size:1.35rem;margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}.card,section.panel{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:21px;box-shadow:0 7px 20px #66523a0a}
+.stat{font-size:1.8rem;font-weight:850;line-height:1.25;color:#477c69;margin:8px 0}.sub{font-size:.9rem;color:var(--muted)}.card .icon{font-size:1.55rem}.card h3{margin:8px 0 2px;font-size:1.02rem}
+table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:11px 9px;border-bottom:1px solid var(--line);vertical-align:top}th{width:30%;color:#66756f;font-weight:650}tr:last-child th,tr:last-child td{border-bottom:0}
+.callout{background:#f0f8f2;border:1px solid #d9ebdf;border-radius:15px;padding:14px 16px;margin-top:14px}.callout.warm{background:#fff6e5;border-color:#f4e5bd}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:12px}.step{padding:16px;border-radius:16px;background:#f8f4ff;border:1px solid #e9e0f7}.step:nth-child(2){background:#eef8f2;border-color:#dceee2}.step:nth-child(3){background:#fff5e9;border-color:#f3e6d4}.step:nth-child(4){background:#fff0ed;border-color:#f3ded8}.step b{display:block;margin-bottom:5px}
+.tag{display:inline-block;background:#eef6ef;color:#477c69;padding:3px 10px;border-radius:999px;font-size:.8rem;margin:2px}
+.missing{background:#fff8e9;border:1px dashed #e8c97f;border-radius:16px;padding:17px}.missing ul{margin:8px 0 0;padding-left:1.3rem}
+footer{text-align:center;padding:25px 0 35px;color:#81818a;font-size:.88rem}
+@media(max-width:600px){.topline{align-items:flex-start;flex-direction:column}.card,section.panel{padding:17px}th{width:36%}nav{gap:6px}}
 </style>
 </head>
 <body>
 <header><div class="wrap">
-<div class="eyebrow">Field notes · 02 December 2026</div>
-<h1>相對重力測量紀錄</h1>
-<p>以 Scintrex CG-6 Autograv 相對重力儀進行測線觀測，整理儀器資訊、測點間距、時間變化與迴圈測量概念。</p>
-<span class="tag">20261202report</span>
+<div class="topline"><span>🧭 FIELD NOTE · 2026.12.02</span><span class="pill">專題紀錄｜20261202report</span></div>
+<div class="hero"><div class="emoji">🌏🔎</div><h1>重力小隊的測量日記</h1><p>使用 Scintrex CG-6 相對重力儀，沿測線進行定點觀測。這頁整理儀器資訊、測點安排，以及為什麼要記錄時間並進行迴圈測量。</p></div>
+<nav><a href="#facts">📌 基本資料</a><a href="#instrument">🔧 儀器介紹</a><a href="#method">📏 測量方式</a><a href="#loop">🔁 迴圈測量</a><a href="#todo">🗂️ 資料待補</a></nav>
 </div></header>
 <main class="wrap">
+<div class="section-title" id="facts"><span class="num">01</span><h2>先看這次測量的重點</h2></div>
 <div class="grid">
-<div class="card"><div class="label">使用儀器</div><div class="metric">CG-6</div><div>Scintrex Autograv</div></div>
-<div class="card"><div class="label">測點間距</div><div class="metric">2 公尺</div><div>沿測線規劃測點</div></div>
-<div class="card"><div class="label">觀測方式</div><div class="metric">迴圈測量</div><div>重複觀測以利檢核</div></div>
+<div class="card"><div class="icon">🔧</div><div class="sub">使用儀器</div><div class="stat">CG-6</div><h3>Scintrex Autograv</h3><div class="sub">相對重力儀</div></div>
+<div class="card"><div class="icon">📏</div><div class="sub">測點間距</div><div class="stat">2 公尺</div><h3>依測線逐點觀測</h3><div class="sub">每相隔 2 m 設置一個測點</div></div>
+<div class="card"><div class="icon">🔁</div><div class="sub">測量規劃</div><div class="stat">迴圈測量</div><h3>重複觀測作檢核</h3><div class="sub">協助掌握時間效應與儀器漂移</div></div>
+<div class="card"><div class="icon">💰</div><div class="sub">儀器價值（現場概估）</div><div class="stat">400 多萬</div><h3>新臺幣</h3><div class="sub">非正式報價或查證價格</div></div>
 </div>
-<section><h2>01｜儀器介紹</h2>
-<p><strong>Scintrex CG-6 Autograv</strong> 是一款相對重力儀，用於量測不同測站之間的重力差異。現場說明提及儀器價值約新臺幣 400 多萬元，此數字為概估，並非正式報價。</p>
+
+<div class="section-title" id="instrument"><span class="num">02</span><h2>認識測量儀器</h2></div>
+<section class="panel">
+<h3>Scintrex CG-6 Autograv｜相對重力儀</h3>
+<p>相對重力儀主要用來比較不同測站之間的重力讀值差異。它量到的是相對變化，不應直接把單一讀值當成該地點的絕對重力值。</p>
+<div class="callout">💡 <strong>簡單理解：</strong>把儀器帶到不同測點，記錄各點讀值，再配合測站位置、觀測時間與必要改正，分析測線上的重力相對變化。</div>
 </section>
-<section><h2>02｜測量方式</h2>
-<ul><li>依測線配置測點，測點間距以 <strong>每 2 公尺</strong> 為單位。</li><li>在各測點架設儀器並進行相對重力觀測。</li><li>完整記錄測站編號、觀測時間與儀器讀值。</li></ul>
+
+<div class="section-title" id="method"><span class="num">03</span><h2>這次怎麼測量？</h2></div>
+<section class="panel">
+<table>
+<tr><th>測量類型</th><td>相對重力測量</td></tr>
+<tr><th>儀器型號</th><td>Scintrex CG-6 Autograv</td></tr>
+<tr><th>測點間距</th><td><strong>2 公尺</strong>（依現場說明）</td></tr>
+<tr><th>觀測安排</th><td>沿測線逐點量測，並安排迴圈重複觀測</td></tr>
+<tr><th>時間紀錄</th><td>每次觀測需保留時間資訊，以利後續分析時間相關變化</td></tr>
+</table>
+<div class="callout warm">📍 <strong>注意：</strong>目前尚未取得測線起終點、總長度、測站數量與各站座標，因此不先推算測點總數或測線長度。</div>
 </section>
-<section><h2>03｜時間變化與迴圈測量</h2>
-<p>重力觀測會受到時間因素影響；此外，相對重力儀的儀器漂移也可能影響讀值。因此測量規劃需保留時間資訊，並透過迴圈方式重複觀測測點或基點。</p>
-<ol class="steps"><li>依序完成測線上的測點觀測。</li><li>依規劃返回重測基點或部分測站。</li><li>比較重複觀測結果，檢核觀測一致性。</li><li>後續資料處理時，再依原始紀錄評估時間變化與漂移改正。</li></ol>
-<div class="note">實際改正方式、迴圈閉合差與成果數值，必須依原始觀測紀錄及課程採用的處理程序決定；本頁不預設或捏造數據。</div>
+
+<div class="section-title" id="loop"><span class="num">04</span><h2>為什麼要做「迴圈測量」？</h2></div>
+<section class="panel">
+<p>重力讀值可能隨時間改變；相對重力儀本身也可能出現儀器漂移。因此除了記錄測站位置，也要記錄觀測時間，並透過重複測量來檢查讀值變化。</p>
+<div class="flow">
+<div class="step"><b>① 從基點出發</b><span class="sub">先觀測基點，建立本次測量的參考讀值。</span></div>
+<div class="step"><b>② 依序測量測點</b><span class="sub">沿測線前進，依 2 公尺間距逐點觀測。</span></div>
+<div class="step"><b>③ 返回重測基點</b><span class="sub">完成一段測線後，回到基點或指定測站再次觀測。</span></div>
+<div class="step"><b>④ 比較前後讀值</b><span class="sub">檢查重複觀測差異，供後續時間效應與漂移處理參考。</span></div>
+</div>
+<div class="callout">🧠 <strong>迴圈的目的：</strong>不是單純多量一次，而是利用重複測量，檢查測量過程中讀值是否隨時間產生系統性變化。</div>
+<p class="sub">實際採用的迴圈順序、基點數量、閉合差標準與改正公式，仍須依當天操作流程及課程資料確認。</p>
 </section>
-<section><h2>04｜現場資料與照片</h2>
-<p>本頁目前呈現已提供的儀器與測量方式摘要。現場照片、測站表、CG-6 原始輸出檔及計算成果尚未加入此 Repository，因此暫不顯示為已完成資料。</p>
-</section>
-<section><h2>05｜資料完整性說明</h2>
-<ul><li>測量日期：2026 年 12 月 2 日（依專案名稱整理）</li><li>儀器型號：Scintrex CG-6</li><li>測點間距：2 公尺</li><li>測量特性：需考慮時間變化，並進行迴圈測量</li></ul>
-<div class="note">本網站為現場紀錄摘要頁。實際測量地點、測線長度、測站數量、觀測讀值、座標與改正成果，待原始資料補齊後更新。</div>
+
+<div class="section-title" id="todo"><span class="num">05</span><h2>資料完整度｜哪些已知、哪些待補？</h2></div>
+<section class="panel">
+<p><span class="tag">✓ 已知資訊</span> <span class="tag">⋯ 待補資料</span></p>
+<div class="grid">
+<div><h3>✓ 已整理</h3><ul><li>測量日期：2026/12/02</li><li>儀器：Scintrex CG-6</li><li>儀器類型：相對重力儀</li><li>測點間距：2 公尺</li><li>需考慮時間變化及迴圈測量</li><li>儀器價值：現場概估 400 多萬元</li></ul></div>
+<div class="missing"><h3>⋯ 尚待補充</h3><ul><li>測量地點與測線位置</li><li>測站編號、座標與高程</li><li>各測站觀測時間及重力讀值</li><li>迴圈順序與基點重複讀值</li><li>儀器原始輸出檔與改正成果</li><li>現場照片檔案</li></ul></div>
+</div>
+<div class="callout warm">⚠️ 本頁是現場紀錄整理，不是最終重力成果報告。尚未提供的測量數值、測站數量、座標與改正結果，均不自行假設或填入。</div>
 </section>
 </main>
-<footer><div class="wrap">20261202report · 相對重力測量紀錄　|　<a href="https://github.com/yian0213/20261202report">查看 GitHub 原始儲存庫</a></div></footer>
+<footer><div class="wrap">🌱 20261202report｜相對重力測量紀錄<br><a href="https://github.com/yian0213/20261202report">查看 GitHub Repository 原始資料</a></div></footer>
 </body></html>
